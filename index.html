@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BG changer</title>
+    <style>
+        body{
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial, Helvetica, sans-serif;
+            transition: background-color 1s;
+        }
+        h1{
+            margin-bottom: auto;
+        }
+          .color {
+            width: 40px;
+            height: 40px;
+            display: inline-block;
+            margin: 10px;
+            border: 2px solid black;
+            cursor: pointer;
+        }
+        #red
+        {
+            background-color: red;
+        }
+        #yellow
+        {
+            background-color: yellow;
+        }
+        #blue
+        {
+            background-color: blue;
+        }
+        #pink
+        {
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <h1> choose your colour</h1>
+    <div class="color" id="red"></div>
+    <div class="color" id="yellow"></div>
+    <div class="color" id="blue"></div>
+    <div class="color" id="pink"></div>
+
+
+    <script>
+      const colors = document.querySelectorAll(".color");
+      colors.forEach(function(color)
+      {
+        color.addEventListener("click",function()
+        {
+           document.body.style.backgroundColor=color.id;
+        });
+      });
+    </script>
+
+</body>
+</html>
